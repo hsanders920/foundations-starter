@@ -1,0 +1,67 @@
+"""
+Name: 
+Peers: (add any collaborators)
+References: (anything you checked to solve this)
+"""
+
+# given list, do not modify directly
+
+words = ["ADJECTIVE1","NOUN1","ADJECTIVE2","NOUN2","ADJECTIVE3","NOUN3",
+         "ADJECTIVE4","ADVERB", "VERB1", "PROPERNOUN", "VERB2", "ADJECTIVE6"," ADJECTIVE7", "NOUN4"]
+# initialized with parts of speech
+
+def story ():
+    """Today I went to the [ADJECTIVE1] mall. I needed to buy a [NOUN1] and a [ADJECTIVE2] [NOUN2] there.
+To get to the mall I first got on the [ADJECTIVE3] PVTA. I usually take the [NOUN3], but the PVTA is so much
+[ADJECTIVE4]. I almost missed the bus but I [ADVERB] [VERB1] and made it in the
+nick of time. On the bus I sat next to [PROPERNOUN]. I couldn't belive it! To pass the time we [VERB2] together
+and had an [ADJECTIVE6] time! When I got to the mall all the stores were closed.
+I was so [ADJECTIVE7] but then found a [NOUN4] on the ground and felt much better!"""
+    
+# Task 1:
+#  Complete the function "get_words" below:
+def get_words():
+    """ add string
+    """
+    
+   
+    
+        
+
+
+
+# Task 2:
+#  Complete the function "check_if_nums" below:
+def check_if_nums():
+    """ 
+    """
+
+    
+#Task 3:
+#  Complete the function "capitalize_correct" below:
+def capitalize_correct():
+     """ 
+    """
+
+#Task 4:
+#  Complete the function "print_all" below:
+def print_all():
+     """ 
+    """
+   
+    
+
+
+# ---------------------------------------
+# Do not modify anything below this line
+# ---------------------------------------
+
+
+# Do not modify this function
+def main ():
+    
+
+# Do not modify these two lines
+if __name__ == "__main__":
+    main()
+
