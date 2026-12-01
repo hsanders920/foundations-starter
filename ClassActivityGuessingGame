@@ -1,34 +1,42 @@
-Given this information about three charecters:
+Given this information about three characters:
 characters = {
     "Senda Bear": {
         "Is the character human?": "no",
-        "Is the chaercter in an animated series?": "no",
+        "Is the character in an animated series?": "no",
         "Does the character have an animal in their name?": "yes"
     },
     "Scooby-Doo": {
         "Is the character human?": "no",
-        "Is the chaercter in an animated series?": "yes",
+        "Is the character in an animated series?": "yes",
         "Does the character have an animal in their name?": "no"
     },
     "Batman": {
         "Is the character human?": "yes",
-        "Is the chaercter in an animated series?": "yes",
+        "Is the character in an animated series?": "yes",
         "Does the character have an animal in their name?": "yes"
     }
 }
-Create a program that, prompting the user to think of any charecter, is able to guess what they were thinking.
-If the user responds in a way that does not correspond to any answer, print "error: thinking of a charecter not known, try again"
+
+Create a program that, prompting the user to think of any character, is able to guess what they were thinking.
+If the user responds in a way that does not correspond to any answer, print "error: thinking of a character not known, try again"
 and restart the game.
 
 Ex. 1
-Is the charecter human- no
-Is the charecter in an animated series- yes
-Does the charecter have an animal in their name- no
+Is the character human- no
+Is the character in an animated series- yes
+Does the character have an animal in their name- no
 You're thinking of Scooby-Doo!
 
 
 Ex. 2
-Is the charecter human- no
-Is the charecter in an animated series- yes
-Does the charecter have an animal in their name- yes
-error: thinking of a charecter not known, try again
+Is the character human- no
+Is the character in an animated series- yes
+Does the character have an animal in their name- yes
+error: thinking of a character not known, try again
+
+Instructor information: 
+Instructors will introduce this activity for nested loops putting the character information up on screen.
+Students will then have 5-7 minutes to work through the basic structure of the code by themselves by first
+writing/drawing out the logic of the code and beginning to write actual python for it. The instructor will
+then regroup the students and ask for their input as they first draw a flow chart of the code's logic,
+then work to convert the flowchart into python code.
