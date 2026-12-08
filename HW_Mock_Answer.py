@@ -1,5 +1,5 @@
 """
-Name: 
+Name: Hannah Sanders
 Peers: (add any collaborators)
 References: (anything you checked to solve this)
 """
@@ -32,9 +32,9 @@ def get_words():
     words[5]= input("give me a noun: ")
     words[6]= input("give me an adjective: ")
     words[7]= input("give me an adverb: ")
-    words[8]= input("give me a verb: ")
+    words[8]= input("give me a past tense verb: ")
     words[9]= input("give me a proper noun: ")
-    words[10]= input("give me a verb: ")
+    words[10]= input("give me a past tense verb: ")
     words[11]= input("give me an adjective: ")
     words[12]= input("give me an adjective: ")
     words[13]= input("give me a noun: ")
@@ -42,30 +42,31 @@ def get_words():
 
 # Task 2:
 #  Complete the function "check_if_nums" below:
-def check_if_nums():
+def check_if_nums(words):
     """ add your string
     """
     for word in words:
         for char in word:
-            if char.isdigit():
+            if char.isdigit() == True:
                 print("error, digit in word")
-                get_words()
-            else:
-                break
+                main()
+            
             
         
             
-        
-        
-    
-
-    
 #Task 3:
 #  Complete the function "capitalize_correct" below:
-def capitalize_correct():
+def capitalize_correct(words):
      """ add your string
     """
-
+     for value in range(0,13):
+         index= value
+         if value == 9:
+             words[index]= words[index].title
+         else:
+             words[index]= words[index].lower()  
+     return words
+         
 #Task 4:
 #  Complete the function "print_all" below:
 def print_all():
@@ -90,8 +91,8 @@ I was so {words[12]} but then found a {words[13]} on the ground and felt much be
 # Do not modify this function
 def main ():
     get_words()
-    check_if_nums()
-    capitalize_correct()
+    check_if_nums(words)
+    capitalize_correct(words)
     print_all()
     
 
