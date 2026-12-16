@@ -17,13 +17,20 @@ For this homework you need to complete three tasks:
 1) Make the `get_words` function
    This function asks for the user to input the required words for the game.
    In this function, you should store the inputs in given list by overwriting the strings already stored.
-3) Make the `check_if_nums` function with input checking for the requested option
+2) Make the `check_if_nums` function with input checking for the requested option
    In this function you should go through each of the user inputted words and check to see whether any character of the word contain any numbers. Since the game only wants letter characters, you will have to check whether the user input is correct. If there are any numbers, your program should print out "Error: Non-letter character in word. Try again!" and restart the program from the beginning, asking for each word over again.
-5) Make the `capitalize_correct` function with input checking for the requested option.
+3) Make the `capitalize_correct` function with input checking for the requested option.
    In this function, you should make sure that each character in the user input is lower case, except for the first letter for the input that is a proper noun.
-7) Make the ‘print_all’ function
+4) Make the ‘print_all’ function
    In this function you should rewrite the Madlibs story written up top inserting the user inputs in the proper places. NOTE you should not simply type what the user inputted but call it from the list, treating the user input as a variable that can be anything.
 
+*Make sure to remove pass from each function before starting work*
+
+Objectives:
+1) Students will be able to use string functions to modify strings
+2) Students will be able to overwrite lists and will understand how to work with data stored in a list
+3) Students will understand how to print strings using f strings
+   
 So you understand what we are shooting for, an example run looks like this:
 
 Give me an adjective: pretty
