@@ -1,3 +1,5 @@
+#this is an example of the dangers of coding without planning
+#This code is technically functional, but, in a larger scale this approach would be very labor intensive
 '''Characters = {
     "Senda Bear": {
         "Is the character human?": "no",
